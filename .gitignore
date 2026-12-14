@@ -1,0 +1,14 @@
+# Virtual environment and local files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+.env.*
+
+# Local-only notes, raw scrape archive, cookies, and Thai reading copy
+cookies.txt
+lottery_prediction_plan.md
+lottery_historical_data.csv
+README_TH.md
